@@ -4009,6 +4009,7 @@
   "simplify:e659b76b-dfdc-4b49-bcc0-27140e26325d": "2026-09-21",
   "simplify:e662541b-581b-41b7-a669-b4486464c608": "2026-07-22",
   "simplify:e671d1ed-b76e-49b7-8d2a-81b5e6f9f4ed": "2026-07-22",
+  "simplify:e6cacc81-542e-4bda-8cb8-94e57cda058b": "2026-11-30",
   "simplify:e6db0bd6-76f1-4615-b791-fb0f7674f780": "2026-07-22",
   "simplify:e6dd9201-55c5-46cf-a0bc-b9d1b81d9359": "2026-10-17",
   "simplify:e6e2f164-a369-4302-b4df-28307e6e6179": "2026-07-22",
@@ -4517,6 +4518,7 @@
   "microsoft|software engineer securing ai": "2026-11-24 simplify",
   "motorola|android applications developer": "2026-11-28 simplify",
   "motorola|web interface software engineer": "2026-11-28 simplify",
+  "msci|software engineer": "2026-11-30 simplify",
   "m|technology development program software engineering ai engineering platforms": "2026-11-28 simplify",
   "m|technology development program software engineering commercial application development": "2026-11-28 simplify",
   "m|technology development program software engineering identity risk technology": "2026-11-28 simplify",
@@ -4548,5 +4550,5 @@
   "wyetech|software engineer level 0 full stack development": "2026-11-23 simplify",
   "wyetech|software engineer level 1": "2026-11-24 simplify"
  },
- "last_tier2_at": "2026-11-30T02:46:40+00:00"
+ "last_tier2_at": "2026-11-30T12:28:35+00:00"
 }
