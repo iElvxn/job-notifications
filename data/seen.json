@@ -2641,6 +2641,7 @@
   "simplify:8cad0fcf-e891-4637-91ed-259c291121f3": "2026-08-03",
   "simplify:8ccf1424-6b62-470f-93e0-ad607c1f232d": "2026-10-20",
   "simplify:8ce351e6-944c-4e61-8422-e151a5a7baf2": "2026-08-11",
+  "simplify:8ceb6dc2-349d-4498-97eb-022150ca754e": "2026-12-04",
   "simplify:8cf416d2-c4e8-4bbd-800d-6b10b4b953e3": "2026-07-28",
   "simplify:8d1a8f69-8cf2-44eb-8e74-0921d29de230": "2026-07-31",
   "simplify:8d357db3-4bed-433c-8281-3e0775e1be25": "2026-08-24",
@@ -3766,6 +3767,7 @@
   "simplify:d45ab101-255d-4a8e-b0ad-917ad0a1cc88": "2026-07-22",
   "simplify:d46d2d06-e165-43aa-935a-3100862bc19e": "2026-10-28",
   "simplify:d477274f-b6e9-4cd5-a6d6-1bc88d730ff9": "2026-08-03",
+  "simplify:d48c43d0-bb2a-488e-981e-b4850f5087fe": "2026-12-04",
   "simplify:d48f4133-284f-47da-9dc5-fc700d4535a8": "2026-11-18",
   "simplify:d499b3a6-33e5-437d-81b6-7865a521fb5c": "2026-07-22",
   "simplify:d4ab9cd3-d28a-492f-9243-8813a685900f": "2026-07-28",
@@ -4619,6 +4621,7 @@
   "scout|software engineer new grad agent harnessing": "2026-12-02 simplify",
   "select|application engineer 1": "2026-12-03 simplify",
   "sierra|software engineer 1": "2026-11-28 simplify",
+  "simventions|software developer 1": "2026-12-04 simplify",
   "spacex|software engineer starlink aviation": "2026-12-03 simplify",
   "spacex|software engineer starlink enterprise products": "2026-12-03 simplify",
   "space|software engineer": "2026-12-03 simplify",
@@ -4639,5 +4642,5 @@
   "visionist|applied ai engineer": "2026-12-04 simplify",
   "western|associate software engineer": "2026-12-04 simplify"
  },
- "last_tier2_at": "2026-12-04T09:37:37+00:00"
+ "last_tier2_at": "2026-12-04T18:19:53+00:00"
 }
