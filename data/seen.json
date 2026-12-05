@@ -3764,6 +3764,7 @@
   "simplify:d35bfea3-6726-44d8-99a1-9bcf97ebd7f4": "2026-09-01",
   "simplify:d35dd23b-846b-4263-be1b-ff94fdfab2e5": "2026-09-12",
   "simplify:d3af5ef3-c5be-48e1-a924-8275b36c2ed5": "2026-07-22",
+  "simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e": "2026-12-05",
   "simplify:d3b9d664-582b-4b4c-a7bb-70489dda21e2": "2026-09-16",
   "simplify:d3bdb070-74f3-4fe0-ad6a-508f9dc3d75a": "2026-08-07",
   "simplify:d3c098a3-25fd-4752-926c-073c5ef98949": "2026-08-12",
@@ -4572,6 +4573,7 @@
   "affirm|software engineer i fullstack disputes platform": "2026-12-02 greenhouse",
   "amazon|software developer engineer": "2026-12-01 simplify",
   "amazon|software development engineer aws neuron graph compiler": "2026-12-05 simplify",
+  "amentum|c c gui developer": "2026-12-05 simplify",
   "amentum|software engineer 1": "2026-11-28 simplify",
   "analog|associate engineer quality engineering": "2026-11-28 simplify",
   "anduril|2027 new grad optical engineer": "2026-12-01 greenhouse",
@@ -4665,5 +4667,5 @@
   "visionist|applied ai engineer": "2026-12-04 simplify",
   "western|associate software engineer": "2026-12-04 simplify"
  },
- "last_tier2_at": "2026-12-05T08:58:24+00:00"
+ "last_tier2_at": "2026-12-05T17:42:19+00:00"
 }
