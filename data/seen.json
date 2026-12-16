@@ -426,6 +426,7 @@
   "simplify:036f95f0-b954-4120-bd02-980666b57a4d": "2026-07-22",
   "simplify:0374875f-3923-4f08-a133-af725d47bba7": "2026-07-22",
   "simplify:037b975c-a205-4233-a14e-db1ef66822d9": "2026-07-22",
+  "simplify:0382be13-ec9a-4047-baf2-2978cbe7e73b": "2026-12-16",
   "simplify:03846952-d653-4d85-82ca-f4d9b87f6a53": "2026-07-22",
   "simplify:03867a03-9bbc-40a8-9063-6986060ce15b": "2026-09-10",
   "simplify:039da96e-74f6-497c-9ef4-214e31ceb26e": "2026-07-22",
@@ -3192,6 +3193,7 @@
   "simplify:a834d8ef-f2c9-4d3f-a6c3-9776ee7123ca": "2026-07-22",
   "simplify:a84b5ca0-5e89-4893-97cb-4be5aead281c": "2026-08-15",
   "simplify:a864bebf-e087-4574-860e-29229283a0fd": "2026-10-20",
+  "simplify:a87d4727-74ae-4e3e-8895-a7ee09e70026": "2026-12-16",
   "simplify:a882788f-e959-49ab-960a-bcc496421c91": "2026-12-01",
   "simplify:a8969c6b-0534-4d5e-908a-45a01eb2a01c": "2026-07-22",
   "simplify:a8ad3e04-98f4-41c1-949d-f0ff017efa48": "2026-07-22",
@@ -3329,6 +3331,7 @@
   "simplify:af9b003f-eabf-4313-a486-425b39e293ca": "2026-07-22",
   "simplify:afd28428-b573-4eca-9081-28b2a369f806": "2026-12-15",
   "simplify:afd2e61c-f545-47bc-a2cc-cd9956d7fa62": "2026-11-11",
+  "simplify:afeb94cf-496d-4745-9e0c-1de13cc40b03": "2026-12-16",
   "simplify:aff27bcc-4c0d-4249-89b5-1e898f2c9726": "2026-08-07",
   "simplify:aff3422f-383b-44e6-9d0f-918bc9bc2543": "2026-07-22",
   "simplify:aff3b07e-f991-4ab5-8103-d34a646653f8": "2026-07-22",
@@ -4798,6 +4801,7 @@
   "peraton|software engineer": "2026-12-09 simplify",
   "procore|software engineer uiam permissions": "2026-12-15 simplify",
   "radical|software engineer": "2026-12-15 simplify",
+  "red|junior cloud software engineer": "2026-12-16 simplify",
   "rfa|systems engineer": "2026-12-15 simplify",
   "roblox|2027 engine software engineer early career": "2026-12-16 greenhouse",
   "roblox|2027 frontend software engineer early career": "2026-12-16 greenhouse",
@@ -4817,9 +4821,11 @@
   "st|ai scientific computing engineer": "2026-12-12 simplify",
   "super|software engineer": "2026-12-15 simplify",
   "topline|software engineer associate": "2026-12-11 simplify",
+  "trimble|ai agentic software engineer": "2026-12-16 simplify",
   "trinzic|entry level software engineer flight software and computer vision": "2026-12-12 simplify",
   "trinzic|junior software engineer": "2026-12-15 simplify",
   "txse|core exchange developer": "2026-12-15 simplify",
+  "tyler|software developer": "2026-12-16 simplify",
   "university|software engineer": "2026-12-12 simplify",
   "vermeer|it software engineer": "2026-12-15 simplify",
   "visionist|applied ai engineer": "2026-12-11 simplify",
@@ -4829,5 +4835,5 @@
   "wolverine|entry level c software engineer": "2026-12-15 simplify",
   "zotec|software engineer 1": "2026-12-11 simplify"
  },
- "last_tier2_at": "2026-12-16T09:48:33+00:00"
+ "last_tier2_at": "2026-12-16T19:41:47+00:00"
 }
