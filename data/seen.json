@@ -469,6 +469,7 @@
   "simplify:05907ddc-a984-4b76-88f3-e3a1de4c4425": "2026-08-11",
   "simplify:05bd45cb-da24-4b7e-8939-30ee09ff4c4f": "2026-08-03",
   "simplify:05f7dd48-c15c-4144-8a19-8bee502520d4": "2026-10-20",
+  "simplify:061a5864-d312-4108-9c2f-d286f7ded3dd": "2026-12-17",
   "simplify:06263188-040c-4beb-918d-ac5cb0924394": "2026-11-05",
   "simplify:062d52cd-75cb-4a14-a428-ccae778d2f6d": "2026-07-22",
   "simplify:065d2da2-5763-4c60-b6bf-8905264983ce": "2026-09-14",
@@ -4794,6 +4795,7 @@
   "new|associate business application developer": "2026-12-15 simplify",
   "nordson|software engineer 1": "2026-12-15 simplify",
   "northrop|associate software systems engineer engineering knowledge systems": "2026-12-15 simplify",
+  "oddball|front end accessibility engineer": "2026-12-17 simplify",
   "oracle|application software engineer 1": "2026-12-10 simplify",
   "oracle|core infrastructure engineer 2": "2026-12-16 simplify",
   "oracle|software engineer core infrastructure": "2026-12-12 simplify",
@@ -4836,5 +4838,5 @@
   "wolverine|entry level c software engineer": "2026-12-15 simplify",
   "zotec|software engineer 1": "2026-12-11 simplify"
  },
- "last_tier2_at": "2026-12-17T01:02:34+00:00"
+ "last_tier2_at": "2026-12-17T07:11:14+00:00"
 }
