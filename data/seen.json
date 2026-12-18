@@ -2523,6 +2523,7 @@
   "simplify:7f9bed81-910c-451c-afca-90b42ff6ac4e": "2026-09-03",
   "simplify:7fa184d8-1d6e-474e-afac-7571cf147fe7": "2026-08-13",
   "simplify:7fb4df11-724b-4388-80ba-7b185189f957": "2026-10-26",
+  "simplify:7fb641c7-7c13-4db8-87e8-0fce73ae9aea": "2026-12-18",
   "simplify:7fc39317-d604-49b6-b040-6ff19b02c712": "2026-11-21",
   "simplify:7fe84778-db60-4cf1-a1c1-8dbbc12097d5": "2026-07-22",
   "simplify:7fe90a2a-0330-4ae9-9898-f398dc5bad9e": "2026-07-22",
@@ -3333,6 +3334,7 @@
   "simplify:ae7ac1d8-d114-4fd2-8588-3298ee46931a": "2026-07-22",
   "simplify:ae8f2d15-f85c-46a9-aa5c-b8e411e7d840": "2026-07-22",
   "simplify:ae901c8a-4c94-4381-a067-cf2cd4c4d497": "2026-09-16",
+  "simplify:ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4": "2026-12-18",
   "simplify:ae9efb80-c34c-4b8e-bf04-7c5bfb7f3355": "2026-08-18",
   "simplify:aecaab63-3c94-4ada-9860-efdc777ef42f": "2026-07-22",
   "simplify:aed12709-b072-4233-a4fe-23389392a6aa": "2026-07-22",
@@ -4733,6 +4735,7 @@
   "workday/nvidia:JR2029164": "2026-11-10",
   "workday/nvidia:JR2030894": "2026-12-07",
   "workday/nvidia:JR2030928": "2026-12-07",
+  "workday/nvidia:JR2031657": "2026-12-18",
   "workday/salesforce:JR307116": "2026-10-29",
   "workday/salesforce:JR330400": "2026-10-14",
   "workday/salesforce:JR334858": "2026-07-29",
@@ -4772,6 +4775,7 @@
   "asrc|full stack developer": "2026-12-15 simplify",
   "assetmark|associate engineer": "2026-12-15 simplify",
   "bnsf|product platform enterprise full stack software engineer": "2026-12-11 simplify",
+  "bny|associate full stack engineer": "2026-12-18 simplify",
   "boeing|entry level software engineer developers": "2026-12-12 simplify",
   "broadview|ai context engineer": "2026-12-11 simplify",
   "capgemini|junior ai native software engineer": "2026-12-15 simplify",
@@ -4821,6 +4825,7 @@
   "northrop|associate software systems engineer engineering knowledge systems": "2026-12-15 simplify",
   "northwestern|software developer associate": "2026-12-18 simplify",
   "northwestern|solutions engineer associate": "2026-12-18 simplify",
+  "nvidia|software verification engineer new college grad 2027": "2026-12-18 workday",
   "oddball|front end accessibility engineer": "2026-12-17 simplify",
   "oracle|core infrastructure engineer 2": "2026-12-16 simplify",
   "oracle|software engineer core infrastructure": "2026-12-12 simplify",
@@ -4852,6 +4857,7 @@
   "st|ai scientific computing engineer": "2026-12-12 simplify",
   "super|software engineer": "2026-12-15 simplify",
   "topline|software engineer associate": "2026-12-11 simplify",
+  "trafigura|associate forward deployed engineer": "2026-12-18 simplify",
   "trimble|ai agentic software engineer": "2026-12-16 simplify",
   "trinzic|entry level software engineer flight software and computer vision": "2026-12-12 simplify",
   "trinzic|junior software engineer": "2026-12-15 simplify",
@@ -4866,5 +4872,5 @@
   "wolverine|entry level c software engineer": "2026-12-15 simplify",
   "zotec|software engineer 1": "2026-12-11 simplify"
  },
- "last_tier2_at": "2026-12-18T14:08:11+00:00"
+ "last_tier2_at": "2026-12-18T18:50:19+00:00"
 }
