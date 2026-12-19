@@ -4627,6 +4627,7 @@
   "simplify:fb29fcfc-780f-4938-b6c8-9d73ba45b207": "2026-11-03",
   "simplify:fb32d8c1-90d9-4e21-85fa-e0b10b5d15a5": "2026-08-07",
   "simplify:fb36b1cc-b7db-4245-b995-01063045a9f2": "2026-07-22",
+  "simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1": "2026-12-19",
   "simplify:fb5917ce-bd82-47ef-85e5-deb003001c61": "2026-07-22",
   "simplify:fb7e5b37-dce6-487d-9ad2-a804d73279bf": "2026-09-10",
   "simplify:fb8993b6-84c3-4607-801f-ed29b702f2f8": "2026-07-22",
@@ -4788,6 +4789,7 @@
   "amazon|software engineer i product engineering discovery recommendations": "2026-12-18 amazon",
   "amentum|entry level software engineer": "2026-12-19 simplify",
   "amentum|software engineer 1": "2026-12-18 simplify",
+  "apple|systems software engineer": "2026-12-19 simplify",
   "asrc|full stack developer": "2026-12-15 simplify",
   "assetmark|associate engineer": "2026-12-15 simplify",
   "assetmark|junior calculations software engineer": "2026-12-19 simplify",
@@ -4888,5 +4890,5 @@
   "whitematter|ai field developer": "2026-12-17 simplify",
   "wolverine|entry level c software engineer": "2026-12-15 simplify"
  },
- "last_tier2_at": "2026-12-19T01:39:35+00:00"
+ "last_tier2_at": "2026-12-19T06:56:19+00:00"
 }
