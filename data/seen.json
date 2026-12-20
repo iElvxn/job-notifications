@@ -1322,6 +1322,7 @@
   "simplify:38218558-17c2-4539-98bd-c9a69e00303e": "2026-07-22",
   "simplify:3850cd46-4749-462c-b106-06e568d3c84a": "2026-07-22",
   "simplify:3859ee3a-9bd7-4c36-98c9-4e3c8984ced5": "2026-07-22",
+  "simplify:385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9": "2026-12-20",
   "simplify:386cfd56-38d2-46f4-b0c6-c08efe688b73": "2026-07-22",
   "simplify:3894dc6f-4a40-46a7-a802-6df2df2be783": "2026-11-06",
   "simplify:38bfa52f-a27c-4720-83bc-a784421b3807": "2026-07-22",
@@ -4842,6 +4843,7 @@
   "nvidia|software verification engineer new college grad 2027": "2026-12-18 workday",
   "oddball|front end accessibility engineer": "2026-12-17 simplify",
   "oracle|core infrastructure engineer 2": "2026-12-16 simplify",
+  "oracle|oracle netsuite cash treasury application software engineer 2": "2026-12-20 simplify",
   "parambil|forward deployed engineer": "2026-12-20 simplify",
   "peraton|physical scientist software developer": "2026-12-15 simplify",
   "procore|software engineer uiam permissions": "2026-12-15 simplify",
@@ -4880,5 +4882,5 @@
   "whitematter|ai field developer": "2026-12-17 simplify",
   "wolverine|entry level c software engineer": "2026-12-15 simplify"
  },
- "last_tier2_at": "2026-12-20T13:16:00+00:00"
+ "last_tier2_at": "2026-12-20T17:51:24+00:00"
 }
