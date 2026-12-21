@@ -1767,6 +1767,7 @@
   "simplify:541b7177-0a14-41ed-9ffb-9cc0f5cf924a": "2026-10-07",
   "simplify:542753ed-5d89-4aa7-855f-a20530ae5084": "2026-11-17",
   "simplify:54341115-e630-4bf3-adbd-85b2174da927": "2026-07-22",
+  "simplify:543b0d2b-5053-41c6-b370-5165047f095c": "2026-12-21",
   "simplify:5443fedc-d890-4929-9ace-e2ce40d1b5a6": "2026-11-09",
   "simplify:5455b937-ca16-4e56-89ad-4f0bd88daaf6": "2026-11-18",
   "simplify:546b6462-6dbf-4660-9844-f0e047196d87": "2026-12-08",
@@ -3110,6 +3111,7 @@
   "simplify:a089c313-a921-4cf1-bd61-342d353de938": "2026-07-22",
   "simplify:a09cf555-8369-4d01-af36-f754b95ce412": "2026-07-22",
   "simplify:a0b5f209-6e43-46af-9d7f-459315a7b21d": "2026-08-19",
+  "simplify:a0ff7708-eecd-4cca-8f73-d062d91a94f2": "2026-12-21",
   "simplify:a10690dd-586c-41d0-9609-4b55fa5eba3a": "2026-08-03",
   "simplify:a10ca49c-25c2-42e5-971a-9e76f1b60fdb": "2026-08-03",
   "simplify:a1207d00-acc5-4c19-81b1-f641537fd9fd": "2026-09-01",
@@ -4841,7 +4843,7 @@
   "northwestern|solutions engineer associate": "2026-12-18 simplify",
   "nvidia|software verification engineer new college grad 2027": "2026-12-18 workday",
   "oddball|front end accessibility engineer": "2026-12-17 simplify",
-  "oracle|core infrastructure engineer 2": "2026-12-16 simplify",
+  "oracle|core infrastructure engineer 2": "2026-12-21 simplify",
   "oracle|oracle netsuite cash treasury application software engineer 2": "2026-12-20 simplify",
   "parambil|forward deployed engineer": "2026-12-20 simplify",
   "peraton|physical scientist software developer": "2026-12-15 simplify",
@@ -4877,9 +4879,10 @@
   "tyler|software developer": "2026-12-16 simplify",
   "usaa|full stack software engineer": "2026-12-18 simplify",
   "vermeer|it software engineer": "2026-12-15 simplify",
+  "weekday|associate forward deployed engineer": "2026-12-21 simplify",
   "weekday|software engineer ai expert": "2026-12-15 simplify",
   "whitematter|ai field developer": "2026-12-17 simplify",
   "wolverine|entry level c software engineer": "2026-12-15 simplify"
  },
- "last_tier2_at": "2026-12-21T03:54:51+00:00"
+ "last_tier2_at": "2026-12-21T11:16:26+00:00"
 }
