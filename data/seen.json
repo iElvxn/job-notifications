@@ -976,6 +976,7 @@
   "simplify:243a6652-1866-46ac-8e2e-1d9ce0acb1c1": "2026-12-03",
   "simplify:24400528-c1a8-490d-9035-fea9c63d1c68": "2026-09-10",
   "simplify:2448117a-1dcc-4ed7-8746-9d828b68bdf7": "2026-09-04",
+  "simplify:24489238-a3f5-4f65-8bc0-159951e35c2d": "2026-12-22",
   "simplify:24653590-27f4-435f-9fb7-92e5dd9a6217": "2026-07-22",
   "simplify:247fd114-6046-4c46-853c-a15c455a2486": "2026-07-31",
   "simplify:248bd865-39b3-4dab-8ccf-6a8fed297dc7": "2026-08-12",
@@ -1291,6 +1292,7 @@
   "simplify:35bdadb3-6dd8-4e23-b36d-a34aa8762510": "2026-07-22",
   "simplify:35bf28b6-d8d8-4227-9409-f3fbd75ac867": "2026-11-25",
   "simplify:35c44a71-2cec-49fb-9bd4-234c09d098e5": "2026-10-08",
+  "simplify:35d13256-2877-45bc-b286-19999d397f0b": "2026-12-22",
   "simplify:35e8ca00-935c-4c8f-8171-cf380c28e795": "2026-07-22",
   "simplify:35fd0ab8-45a8-44c2-93b6-be8ecf688597": "2026-07-29",
   "simplify:36105160-307d-40ce-b0bd-e200d768a5fd": "2026-07-22",
@@ -1506,6 +1508,7 @@
   "simplify:447da65c-cf16-4766-8c92-9114d245adf3": "2026-07-22",
   "simplify:448401ce-27f5-49e8-b37f-000f9d193911": "2026-07-22",
   "simplify:448885da-fdf1-4759-b904-870c29e0369e": "2026-07-31",
+  "simplify:4491cdd3-5cf1-4d83-91f3-1203313519a3": "2026-12-22",
   "simplify:44bc6e09-0159-4bad-863f-c6a1f1726ca6": "2026-08-21",
   "simplify:44c6ed71-01ca-4794-a690-e71ae479b79b": "2026-09-01",
   "simplify:44c90e9f-c59c-4e93-b432-02dfb8511e62": "2026-08-21",
@@ -1997,6 +2000,7 @@
   "simplify:6061e013-82e1-4da5-9c43-a70b864b15f4": "2026-07-22",
   "simplify:60aa966e-b8e8-4190-9e9b-98a2a53c3dc7": "2026-08-12",
   "simplify:60ba5d46-1da9-4411-9d8c-797c4a1811f2": "2026-11-11",
+  "simplify:60bc5727-fff7-47f4-b274-560b8f01ca50": "2026-12-22",
   "simplify:60c91828-d8ac-40fd-babc-1c5301d3eadd": "2026-07-22",
   "simplify:60cd07a7-522a-4d30-988d-a8a2fd6cb302": "2026-11-28",
   "simplify:60d005ff-fe23-4fdd-9573-6188bca2a95f": "2026-08-11",
@@ -4811,6 +4815,7 @@
   "amazon|software engineer i product engineering discovery recommendations": "2026-12-18 amazon",
   "amazon|system development engineer i central infrastructure analytics team ciat": "2026-12-21 amazon",
   "amentum|entry level software engineer": "2026-12-19 simplify",
+  "amentum|junior c or c developer": "2026-12-22 simplify",
   "amentum|software engineer 1": "2026-12-18 simplify",
   "apple|systems software engineer": "2026-12-19 simplify",
   "asrc|full stack developer": "2026-12-15 simplify",
@@ -4818,6 +4823,8 @@
   "assetmark|junior calculations software engineer": "2026-12-19 simplify",
   "bny|associate full stack engineer": "2026-12-18 simplify",
   "capgemini|junior ai native software engineer": "2026-12-15 simplify",
+  "cast|junior software engineer": "2026-12-22 simplify",
+  "cdphp|software engineer": "2026-12-22 simplify",
   "celestica|software engineer graduate development program software": "2026-12-15 simplify",
   "centurylink|software engineer 2": "2026-12-21 simplify",
   "centurylink|software engineer 2 ai native development rapid prototyping": "2026-12-21 simplify",
@@ -4874,6 +4881,7 @@
   "oracle|oracle netsuite cash treasury application software engineer 2": "2026-12-20 simplify",
   "parambil|forward deployed engineer": "2026-12-20 simplify",
   "peraton|physical scientist software developer": "2026-12-15 simplify",
+  "pnc|software engineer associate multiple teams": "2026-12-22 simplify",
   "procore|software engineer uiam permissions": "2026-12-15 simplify",
   "q2|software engineer": "2026-12-19 simplify",
   "radical|software engineer": "2026-12-15 simplify",
@@ -4918,5 +4926,5 @@
   "whitematter|ai field developer": "2026-12-17 simplify",
   "wolverine|entry level c software engineer": "2026-12-15 simplify"
  },
- "last_tier2_at": "2026-12-22T16:15:56+00:00"
+ "last_tier2_at": "2026-12-22T21:35:39+00:00"
 }
