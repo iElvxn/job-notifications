@@ -658,6 +658,7 @@
   "simplify:127c2c68-37d3-4f23-9b36-558d6f11ae5b": "2026-12-15",
   "simplify:1290c479-e4bc-40d4-806d-65ac0c03375d": "2026-07-22",
   "simplify:1293956c-e2b6-4ab2-865b-a627ed10e56d": "2026-08-05",
+  "simplify:1299ea67-9d01-45e7-8a79-050b247c9fdc": "2026-12-24",
   "simplify:12a00259-3086-4a8d-9bba-402215f06ec3": "2026-09-09",
   "simplify:12ab8bbb-1f52-460e-a738-e1ef336e0845": "2026-10-14",
   "simplify:12b37514-55d3-4d2b-889d-499ef0584772": "2026-10-27",
@@ -3661,6 +3662,7 @@
   "simplify:bf7ce817-b414-4f35-8429-e193f9e74eff": "2026-07-22",
   "simplify:bf9c69e7-fff4-453c-ba04-3b0a7f1bc733": "2026-08-26",
   "simplify:bfa6d860-85c2-4118-8d8c-e224b9e52584": "2026-07-22",
+  "simplify:bfb95fdf-8a36-4810-819a-5d319dc47a82": "2026-12-24",
   "simplify:bfd1c427-89d3-4f8c-bbf9-9989c11db135": "2026-08-06",
   "simplify:bfeda75e-cae7-4576-bc98-7c02ca535e9e": "2026-10-29",
   "simplify:bff455d1-b0e0-4a6a-8c63-08d5882fc38d": "2026-11-17",
@@ -3871,6 +3873,7 @@
   "simplify:cce50e67-1156-425f-bd5f-4a7dbccf2a0c": "2026-08-18",
   "simplify:ccea935e-1055-419a-834c-8b52c01b71bc": "2026-09-10",
   "simplify:ccec55af-3020-4ce4-9a46-d24c1dff05aa": "2026-07-23",
+  "simplify:cced2221-201e-421c-8438-3b28aa656aa6": "2026-12-24",
   "simplify:ccf805e9-e970-4b46-bde0-96d9de47c8a6": "2026-10-14",
   "simplify:cd2ad6a6-1cb1-4f53-aea1-c0ae6c70dc26": "2026-07-22",
   "simplify:cd2d84ef-5bc1-484b-82a8-b1d56a6d8d53": "2026-07-22",
@@ -4841,6 +4844,7 @@
   "apple|systems software engineer": "2026-12-19 simplify",
   "argonne|assistant software engineer data systems": "2026-12-23 simplify",
   "assetmark|junior calculations software engineer": "2026-12-19 simplify",
+  "axos|ai engineer": "2026-12-24 simplify",
   "bny|associate full stack engineer": "2026-12-18 simplify",
   "cast|junior software engineer": "2026-12-22 simplify",
   "cdphp|software engineer": "2026-12-22 simplify",
@@ -4851,6 +4855,7 @@
   "databricks|ai forward deployed engineer new grad": "2026-12-23 simplify",
   "disco|junior ai product engineer": "2026-12-17 simplify",
   "dow|associate software engineer": "2026-12-23 simplify",
+  "emerson|software developer c net": "2026-12-24 simplify",
   "empower|associate software engineer": "2026-12-18 simplify",
   "evio|associate ai software engineer": "2026-12-17 simplify",
   "exl|junior software developer": "2026-12-17 simplify",
@@ -4923,5 +4928,5 @@
   "whitematter|ai field developer": "2026-12-17 simplify",
   "zendrop|ai first fullstack developer early career": "2026-12-23 simplify"
  },
- "last_tier2_at": "2026-12-24T00:57:58+00:00"
+ "last_tier2_at": "2026-12-24T06:58:04+00:00"
 }
