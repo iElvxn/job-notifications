@@ -709,6 +709,7 @@
   "simplify:1500308c-6503-4df2-8df9-612bfda181f2": "2026-10-08",
   "simplify:15019db0-bd99-4871-89c5-0c4e322637b5": "2026-07-22",
   "simplify:151e40b2-9133-4372-aaaf-9abf682abc11": "2026-12-08",
+  "simplify:1520551c-d6ef-4e15-8ace-7c47804f39d7": "2026-12-28",
   "simplify:152296c2-bbc4-40ed-b170-0c0f9b13fb80": "2026-07-22",
   "simplify:1523206c-d17d-4209-a39b-a6f57d0eb4b9": "2026-07-22",
   "simplify:1530dfa5-7c83-434e-a46e-bead4069bdcd": "2026-07-22",
@@ -4714,6 +4715,7 @@
   "simplify:f946c1fe-f878-4d37-9287-b08b55acbcb6": "2026-07-22",
   "simplify:f96126b1-2518-47bf-8cf3-c60b07118209": "2026-10-30",
   "simplify:f9825cd4-5a5a-4643-a150-970091875b43": "2026-07-22",
+  "simplify:f9868592-9d71-4849-8838-060d666eea76": "2026-12-28",
   "simplify:f99a2b64-7bc0-4c1d-9fc0-3d0c76fb64de": "2026-07-22",
   "simplify:f99b0f28-4c34-4e85-8a26-27c6ea7b386a": "2026-07-22",
   "simplify:f9a48e11-7815-4b71-980b-7e26e6105db7": "2026-07-22",
@@ -4933,6 +4935,7 @@
   "databricks|ai forward deployed engineer new grad": "2026-12-23 simplify",
   "decision|junior software engineer": "2026-12-25 simplify",
   "derex|hyland onbase developer": "2026-12-25 simplify",
+  "digiflight|software engineer l1": "2026-12-28 simplify",
   "donald|data scientist 1 research software developer": "2026-12-26 simplify",
   "dow|associate software engineer": "2026-12-23 simplify",
   "emerson|software developer c net": "2026-12-24 simplify",
@@ -4969,7 +4972,7 @@
   "london|website designer developer": "2026-12-26 simplify",
   "lumen|software engineer 2": "2026-12-26 simplify",
   "lumen|software engineer 2 ai native development rapid prototyping": "2026-12-26 simplify",
-  "meow|software engineer": "2026-12-22 simplify",
+  "meow|software engineer": "2026-12-28 simplify",
   "minth|ai engineer embedded enablement agentic ai": "2026-12-25 simplify",
   "mit|software engineer": "2026-12-26 simplify",
   "mobility|software engineer 1": "2026-12-27 simplify",
@@ -5023,5 +5026,5 @@
   "weekday|associate forward deployed engineer": "2026-12-21 simplify",
   "zendrop|ai first fullstack developer early career": "2026-12-23 simplify"
  },
- "last_tier2_at": "2026-12-28T06:27:04+00:00"
+ "last_tier2_at": "2026-12-28T17:02:43+00:00"
 }
