@@ -367,6 +367,7 @@
   "microsoft:1970393557072925": "2026-11-14",
   "microsoft:1970393557073410": "2026-11-14",
   "microsoft:1970393557073425": "2026-11-24",
+  "microsoft:1970393557073452": "2026-12-29",
   "microsoft:1970393557074534": "2026-11-17",
   "microsoft:1970393557074643": "2026-11-17",
   "microsoft:1970393557075456": "2026-11-20",
@@ -375,6 +376,7 @@
   "microsoft:1970393557113844": "2026-12-05",
   "microsoft:1970393557132054": "2026-12-13",
   "microsoft:1970393557136543": "2026-12-14",
+  "microsoft:1970393557159027": "2026-12-29",
   "simplify:0012aa78-86b4-4df6-adf6-b46844f4ad9f": "2026-07-25",
   "simplify:00142abd-9aec-4fca-9c8d-b46f6fb762d2": "2026-07-22",
   "simplify:00620949-7bbd-4342-a515-87e57990c860": "2026-07-22",
@@ -1703,6 +1705,7 @@
   "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4": "2026-12-05",
   "simplify:4de30a95-06e9-4794-88de-8fc4a06f6850": "2026-07-22",
   "simplify:4deda6be-a646-425e-9411-9a86903827d1": "2026-07-22",
+  "simplify:4df9725a-ec43-49ab-8c3c-6f32fb995c9c": "2026-12-29",
   "simplify:4e0f7ead-dd65-475c-a873-e9f998be70f6": "2026-09-18",
   "simplify:4e16084d-6563-4c52-ab06-097709ce5da2": "2026-07-23",
   "simplify:4e253679-7e15-4e91-b4f3-c685ab851e82": "2026-08-07",
@@ -4960,6 +4963,7 @@
   "bae|software engineer 1": "2026-12-29 simplify",
   "beemac|automation developer": "2026-12-26 simplify",
   "bitdeer|site reliability engineer monitoring platform software engineer": "2026-12-29 simplify",
+  "bny|associate full stack engineer": "2026-12-29 simplify",
   "boost|software developer": "2026-12-27 simplify",
   "britebound|junior software engineer": "2026-12-26 simplify",
   "carebridge|engineer 1": "2026-12-24 simplify",
@@ -5069,5 +5073,5 @@
   "walmart|software engineer 2": "2026-12-23 simplify",
   "zendrop|ai first fullstack developer early career": "2026-12-23 simplify"
  },
- "last_tier2_at": "2026-12-29T08:15:29+00:00"
+ "last_tier2_at": "2026-12-29T16:39:13+00:00"
 }
