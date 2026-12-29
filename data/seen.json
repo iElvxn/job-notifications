@@ -3738,6 +3738,7 @@
   "simplify:bef822fd-5ed1-4394-b834-0255fb9e992e": "2026-07-22",
   "simplify:befb95ee-468b-47b8-9575-5fcbc777da7a": "2026-07-22",
   "simplify:beffc9df-d33a-4e8c-bd21-8ac5229e3ab7": "2026-08-03",
+  "simplify:bf001633-cf95-4fb3-8264-5726499b82e7": "2026-12-29",
   "simplify:bf1928a2-9144-4cef-9ed5-718038b70397": "2026-09-14",
   "simplify:bf1afcd5-7183-4d7b-857c-8dfbf306f6ef": "2026-07-22",
   "simplify:bf3bb7d0-4752-43c7-af63-b4cc89d1b005": "2026-07-22",
@@ -3761,6 +3762,7 @@
   "simplify:c08bb30b-70f9-4e9f-8e9b-1149ed41b216": "2026-08-29",
   "simplify:c09a7d6a-caaa-4820-98b7-82469a8a1b19": "2026-12-25",
   "simplify:c0ac6ad4-9461-42b9-9740-6caf78973162": "2026-07-22",
+  "simplify:c0b85c47-a87f-4b0d-9c70-0b7a6563e245": "2026-12-29",
   "simplify:c0e68386-5f91-485f-86a7-c92db1919740": "2026-10-10",
   "simplify:c0e9542d-f2fa-4edd-8430-0400dc08b3c5": "2026-12-29",
   "simplify:c0f4591f-39f3-4edb-b844-cf93992757ea": "2026-07-22",
@@ -5036,11 +5038,13 @@
   "nvidia|system software engineer new grad": "2026-12-22 simplify",
   "openbots|junior ai engineer": "2026-12-27 simplify",
   "opex|unreal engine c developer warehouse automation": "2026-12-25 simplify",
+  "parsons|software engineer": "2026-12-29 simplify",
   "pioneering|junior software engineer net angular": "2026-12-27 simplify",
   "planetiq|entry level full stack software engineer": "2026-12-25 simplify",
   "pnc|software engineer associate multiple teams": "2026-12-22 simplify",
   "quevera|junior software engineer": "2026-12-26 simplify",
   "quevera|python api developer software engineer 0": "2026-12-26 simplify",
+  "quidelortho|informatics solution engineer": "2026-12-29 simplify",
   "rush|forward deployed engineer ai healthcare technology": "2026-12-26 simplify",
   "safari|web application developer 1 army logistics": "2026-12-26 simplify",
   "savage|software engineer": "2026-12-26 simplify",
@@ -5073,5 +5077,5 @@
   "walmart|software engineer 2": "2026-12-23 simplify",
   "zendrop|ai first fullstack developer early career": "2026-12-23 simplify"
  },
- "last_tier2_at": "2026-12-29T16:39:13+00:00"
+ "last_tier2_at": "2026-12-29T22:23:45+00:00"
 }
