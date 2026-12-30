@@ -1055,6 +1055,7 @@
   "simplify:271f04b2-4017-4e86-b67f-387e7a47b5fe": "2026-09-04",
   "simplify:27354c8c-170b-488f-bbc8-61fbc488b26f": "2026-07-22",
   "simplify:274aa428-8769-4ec7-ab3b-c7010c375afe": "2026-07-22",
+  "simplify:27871362-11f9-4c55-9985-92178f11b1a3": "2026-12-30",
   "simplify:278f5a44-d443-44e9-ad2f-01b560786f6e": "2026-07-22",
   "simplify:279e7051-e541-4865-b50d-cd10a4f29571": "2026-07-22",
   "simplify:27a127fe-f092-4faa-8ba9-7c1861c83c80": "2026-09-17",
@@ -1634,6 +1635,7 @@
   "simplify:49ac054d-6120-45f3-9704-30823f0c902f": "2026-10-30",
   "simplify:49b905b6-7c18-4233-aaa8-6f7e1ce5e06e": "2026-07-22",
   "simplify:49c2813c-ad88-45ad-851e-c2fd5e4180f9": "2026-09-14",
+  "simplify:49c90d69-2644-4296-82a1-3983564973b7": "2026-12-30",
   "simplify:49f79fb8-6c35-4493-b3f0-b9186ad9d271": "2026-07-22",
   "simplify:4a0ac2bd-9aed-42eb-88de-3663340e79b5": "2026-08-18",
   "simplify:4a24f76c-93eb-4463-8d7b-0c9ed7a5ffdd": "2026-07-22",
@@ -2573,6 +2575,7 @@
   "simplify:7ce665b0-c735-431b-934f-3eea56cb22cd": "2026-12-08",
   "simplify:7cf02321-1109-4b76-b4f0-46ea301199c1": "2026-10-29",
   "simplify:7cf39dca-4da5-4076-93e9-afea6cc3271c": "2026-12-18",
+  "simplify:7cf54d94-bbed-4254-8ad2-096b48f03d5c": "2026-12-30",
   "simplify:7cf90be5-721e-4501-ae56-97684360dd1c": "2026-08-04",
   "simplify:7d0b9ee4-e67a-458f-b2e8-9ec664639235": "2026-07-22",
   "simplify:7d4e3c1c-51f7-47f5-bc7d-eb4769c86f3a": "2026-10-23",
@@ -3083,6 +3086,7 @@
   "simplify:99edb73f-92dc-4fdc-9d08-aa1c03d4a50b": "2026-12-29",
   "simplify:99fee0ad-92bd-4ac6-99a0-d812ab1776d0": "2026-10-06",
   "simplify:9a0cff39-959e-49f8-b9e7-26404a0027d5": "2026-07-22",
+  "simplify:9a14fd93-fd38-4aef-b16a-1ab877ceb461": "2026-12-30",
   "simplify:9a15de10-77b4-4bb2-ae42-ed469259f5e8": "2026-07-22",
   "simplify:9a1c0b8c-ea90-48b5-8882-ae7445efba3e": "2026-07-24",
   "simplify:9a334ffd-3252-4f69-a5fc-d3e16083784e": "2026-09-01",
@@ -5015,6 +5019,7 @@
   "lockheed|software engineer rms core": "2026-12-25 simplify",
   "lockheed|sustainment engineer": "2026-12-25 simplify",
   "london|website designer developer": "2026-12-26 simplify",
+  "loop|ai software engineer new grad": "2026-12-30 simplify",
   "lumen|software engineer 2": "2026-12-26 simplify",
   "lumen|software engineer 2 ai native development rapid prototyping": "2026-12-26 simplify",
   "matrix|ai engineer": "2026-12-29 simplify",
@@ -5065,7 +5070,8 @@
   "vsolvit|junior full stack developer": "2026-12-25 simplify",
   "vsolvit|junior software developer c": "2026-12-25 simplify",
   "walmart|software engineer 2": "2026-12-23 simplify",
+  "westat|full stack ai engineer aws": "2026-12-30 simplify",
   "zendrop|ai first fullstack developer early career": "2026-12-23 simplify"
  },
- "last_tier2_at": "2026-12-30T10:00:02+00:00"
+ "last_tier2_at": "2026-12-30T17:27:54+00:00"
 }
