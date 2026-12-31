@@ -2924,6 +2924,7 @@
   "simplify:90b92c02-68ac-4402-b8f2-91494bc89e19": "2026-07-22",
   "simplify:90c10d80-558b-4325-9b3e-e883b3db1a7d": "2026-10-27",
   "simplify:90c98689-b6d9-4277-80b6-6d8d648b6546": "2026-11-21",
+  "simplify:90cc9561-ef65-4a4c-84a5-43a7c77327c5": "2026-12-31",
   "simplify:90db78c6-5299-42af-be1e-45755a035943": "2026-11-11",
   "simplify:90eba3b6-ee58-462c-9160-be4761e299c0": "2026-11-10",
   "simplify:90fee869-7610-4b0e-945a-7327502bae37": "2026-07-22",
@@ -3883,6 +3884,7 @@
   "simplify:c7538d3d-b204-4319-a4ee-0aaa95dac1cc": "2026-12-12",
   "simplify:c7546bb5-49ec-469b-8a16-49691bdd40dc": "2026-07-29",
   "simplify:c76bdf45-b985-490a-83f2-38586bb77ae5": "2026-10-29",
+  "simplify:c76c6487-b449-4470-956c-d5dd09b1c8bb": "2026-12-31",
   "simplify:c76e85e5-07db-4749-9320-811faa5f5f5f": "2026-08-17",
   "simplify:c78d4a32-8ee7-49e9-8f39-e63ea6cd4b9e": "2026-08-04",
   "simplify:c7a67833-979c-4af3-83e1-d17ea4ec0a14": "2026-11-21",
@@ -5047,6 +5049,7 @@
   "quevera|junior software engineer": "2026-12-26 simplify",
   "quevera|python api developer software engineer 0": "2026-12-26 simplify",
   "quidelortho|informatics solution engineer": "2026-12-29 simplify",
+  "red|entry level ai engineer": "2026-12-31 simplify",
   "rush|forward deployed engineer ai healthcare technology": "2026-12-26 simplify",
   "safari|web application developer 1 army logistics": "2026-12-26 simplify",
   "savage|software engineer": "2026-12-26 simplify",
@@ -5074,5 +5077,5 @@
   "vsolvit|junior software developer c": "2026-12-25 simplify",
   "westat|full stack ai engineer aws": "2026-12-30 simplify"
  },
- "last_tier2_at": "2026-12-31T10:41:52+00:00"
+ "last_tier2_at": "2026-12-31T18:10:33+00:00"
 }
