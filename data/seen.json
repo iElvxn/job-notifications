@@ -3205,6 +3205,7 @@
   "simplify:9fba5000-2d16-4967-80f5-949b4a425578": "2026-09-26",
   "simplify:9fc08ecc-c555-4f84-aeef-984cfa3686f1": "2026-08-03",
   "simplify:9fc66465-c638-4a10-a6cc-877f7f9e1966": "2026-07-29",
+  "simplify:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd": "2027-01-02",
   "simplify:9fdf4527-41b5-4634-9595-1806fa5100fe": "2026-07-22",
   "simplify:9ff8def7-4cc8-4f59-aadb-ddec79771bfa": "2026-09-01",
   "simplify:a0151658-2af4-4bbb-837f-bfed922eacff": "2026-09-15",
@@ -4987,6 +4988,7 @@
   "engrain|junior software developer": "2026-12-26 simplify",
   "fiery|software engineer": "2026-12-29 simplify",
   "fiery|software engineer color rip imaging": "2026-12-29 simplify",
+  "flexi|junior full stack software engineer": "2027-01-02 simplify",
   "general|software developer 1": "2026-12-29 simplify",
   "general|software developer 2": "2026-12-29 simplify",
   "hmsa|associate ai engineer": "2027-01-01 simplify",
@@ -5044,5 +5046,5 @@
   "visa|software engineer": "2026-12-30 simplify",
   "westat|full stack ai engineer aws": "2026-12-30 simplify"
  },
- "last_tier2_at": "2027-01-02T00:38:51+00:00"
+ "last_tier2_at": "2027-01-02T07:05:01+00:00"
 }
